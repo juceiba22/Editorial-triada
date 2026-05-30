@@ -1,0 +1,99 @@
+.readerContainer {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 80px); /* Adjust based on navbar height */
+  background-color: #2b2b2b; /* Dark background for reading */
+  color: #fff;
+  overflow: hidden;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #1e1e1e;
+  border-bottom: 1px solid #333;
+}
+
+.leftTools, .centerTools, .rightTools {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.leftTools {
+  flex: 1;
+}
+
+.centerTools {
+  flex: 1;
+  justify-content: center;
+}
+
+.rightTools {
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.bookTitle {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 1.1rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 300px;
+}
+
+.toolBtn {
+  background: transparent;
+  border: 1px solid #444;
+  color: #fff;
+  border-radius: 4px;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.toolBtn:hover:not(:disabled) {
+  background: #333;
+}
+
+.toolBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pageInfo {
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.documentViewer {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+  /* Disable selection to protect content slightly */
+  user-select: none; 
+}
+
+.document {
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.page {
+  background-color: white;
+}
+
+.loadingPdf {
+  color: #888;
+  font-size: 1.1rem;
+  margin-top: 4rem;
+}

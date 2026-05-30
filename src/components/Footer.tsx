@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BookOpen, Instagram, Twitter, Facebook } from "lucide-react";
+import { BookOpen } from "lucide-react";
 import styles from "./Footer.module.css";
 
 export default function Footer() {
@@ -15,9 +15,9 @@ export default function Footer() {
             Transformando la experiencia de lectura. Descubre libros físicos, digitales y sumérgete en nuestra comunidad.
           </p>
           <div className={styles.social}>
-            <a href="#"><Instagram size={20} /></a>
-            <a href="#"><Twitter size={20} /></a>
-            <a href="#"><Facebook size={20} /></a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+            <a href="#">Facebook</a>
           </div>
         </div>
         
